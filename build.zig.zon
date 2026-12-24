@@ -6,7 +6,7 @@
     .dependencies = .{
         .depot_tools = .{
             .url = "https://pkg.lightpanda.io/chromium/depot_tools.git-cb70c994a656601dc6a0d423f49ff57503bd70bc.tar.gz",
-            .hash = "N-V-__8AAO-qeACNeL072q1IWOaQp65Y3svgzWzvmDDWY5sE",
+            .hash = "N-V-__8AAAiweADQcHF_a9XhdWKFb8200c6bWNr5ZT3oVdi9",
         },
     },
     .paths = .{
